@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Privacy Policy — Dutch Subtitle Translator</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 20px 60px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #1a1a1a;
+        background: #f7f7f8;
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 22px;
+        margin-bottom: 4px;
+      }
+      h2 {
+        font-size: 16px;
+        margin: 28px 0 8px;
+      }
+      p.meta {
+        color: #666;
+        font-size: 13px;
+        margin-top: 0;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #e2e2e4;
+        border-radius: 8px;
+        padding: 16px 20px;
+      }
+      code {
+        background: #f0f0f2;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 12.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Dutch Subtitle Translator (browser extension) — last updated 2026-07-22</p>
+
+      <div class="card">
+        <h2>What this extension does</h2>
+        <p>
+          This extension reads the Dutch subtitle text a supported video
+          player (Videoland, KIJK, or NPO) is already displaying, sends that
+          text to a translation service, and shows the translated result as
+          an overlay on top of the video. It does not access, collect, or
+          transmit anything else from the pages it runs on.
+        </p>
+
+        <h2>What data is sent, and to whom</h2>
+        <p>
+          Only the subtitle line currently on screen is sent, to whichever
+          translation provider is selected in the extension's settings:
+        </p>
+        <p>
+          <strong>Default ("Free") provider:</strong> subtitle text is sent
+          to Google's public translation endpoint
+          (<code>translate.googleapis.com</code>). This is the same
+          endpoint used by the Google Translate website; no account or
+          personal identifier is attached to these requests by the
+          extension.
+        </p>
+        <p>
+          <strong>Optional DeepL provider:</strong> if you choose to enter
+          your own DeepL API key, subtitle text is instead sent to DeepL's
+          API (<code>api-free.deepl.com</code> or <code>api.deepl.com</code>)
+          along with that key, so translation usage is billed/tracked
+          against your own DeepL account. Your key is stored only in your
+          browser and is never sent anywhere except directly to DeepL.
+        </p>
+        <p>
+          No other page content, browsing history, personal information, or
+          identifiers are ever read or transmitted by this extension.
+        </p>
+
+        <h2>What data is stored, and where</h2>
+        <p>
+          All settings — enabled/disabled state per site, target language,
+          appearance (size/color/font/position), and your DeepL API key if
+          you provide one — are stored locally in your own browser using
+          the standard <code>chrome.storage.local</code> extension API.
+          This data stays on your device. The developer of this extension
+          does not operate a server, and does not receive, see, log, or
+          store any of it.
+        </p>
+
+        <h2>Analytics and tracking</h2>
+        <p>
+          This extension contains no analytics, telemetry, advertising, or
+          tracking of any kind. It does not use cookies.
+        </p>
+
+        <h2>Third-party services</h2>
+        <p>
+          Translation requests are subject to the respective privacy
+          policies of the service you've selected: Google Translate, or
+          DeepL if you've configured your own API key. This extension has
+          no control over, and takes no responsibility for, how those
+          services handle the text sent to them.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this extension's data handling ever changes, this page will be
+          updated accordingly, along with the "last updated" date above.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
